@@ -1,0 +1,18 @@
+
+[
+  {
+    "question": "What programming languages does the candidate know?",
+    "expected_answer": "Java, Python, C/C++, JavaScript, TypeScript, HTML and CSS",
+    "relevant_ids": [0]
+  },
+  {
+    "question": "What is the candidate's educational qualification?",
+    "expected_answer": "Bachelor of Engineering in Computer Science from BNM Institute of Technology",
+    "relevant_ids": [0]
+  },
+  {
+    "question": "Which technologies were used in Driver Drowsiness Detection?",
+    "expected_answer": "Python, OpenCV, Scikit-learn, Dlib and Twilio",
+    "relevant_ids": [2]
+  }
+]

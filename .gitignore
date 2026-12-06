@@ -21,3 +21,6 @@ data/processed/
 .ipynb_checkpoints/
 
 .vscode/
+
+# Local Qdrant vector database
+data/qdrant_db/
