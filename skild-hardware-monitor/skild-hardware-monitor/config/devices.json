@@ -1,0 +1,33 @@
+
+{
+  "devices": [
+    {
+      "id": "CAM-001",
+      "name": "Front Camera",
+      "type": "Camera",
+      "ip": "192.168.1.101",
+      "status": "online"
+    },
+    {
+      "id": "CAM-002",
+      "name": "Rear Camera",
+      "type": "Camera",
+      "ip": "192.168.1.102",
+      "status": "online"
+    },
+    {
+      "id": "ZED-001",
+      "name": "ZED Box",
+      "type": "Compute Device",
+      "ip": "192.168.1.110",
+      "status": "online"
+    },
+    {
+      "id": "SEN-001",
+      "name": "Motion Sensor",
+      "type": "Sensor",
+      "ip": "192.168.1.120",
+      "status": "online"
+    }
+  ]
+}
